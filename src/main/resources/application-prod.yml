@@ -1,0 +1,15 @@
+spring:
+  config:
+    activate:
+      on-profile: prod
+
+wms:
+  authentication:
+    development-user-enabled: false
+
+server:
+  servlet:
+    session:
+      cookie:
+        secure: true
+        same-site: lax
